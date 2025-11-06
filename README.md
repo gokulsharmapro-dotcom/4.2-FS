@@ -10,7 +10,7 @@ Demonstrates routing, HTTP methods, validation, and error handling in Node.js.
 
 ### 1. Install Node.js
 - Download Node.js LTS from [nodejs.org](https://nodejs.org/) and install.
-- Verify installation:
+- Verify installation:.
 
 ```bash
 node -v
